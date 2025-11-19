@@ -1,6 +1,6 @@
    import React from 'react';
    
-import MultiStepForm from './MultiStepForm.js'
+import CountdownTimer from './CountdownTimer.js'
 import './App.css'; // Assuming you have an App.css file for styling
   // Adjust the path as necessary
 function App() {
@@ -8,7 +8,7 @@ function App() {
 
   return (
     <div className="App">
-      <MultiStepForm />
+      <CountdownTimer />
     </div>  
   );
 } 
