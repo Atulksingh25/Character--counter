@@ -1,6 +1,6 @@
    import React from 'react';
    
-import Tabs from './Tabs.js'
+import CharacterCounter from './CharacterCounter.js'
 import './App.css'; // Assuming you have an App.css file for styling
   
 function App() {
@@ -8,7 +8,7 @@ function App() {
 
   return (
     <div className="App">
-      <CharCounter />
+      <CharacterCounter />
     </div>  
   );
 } 
